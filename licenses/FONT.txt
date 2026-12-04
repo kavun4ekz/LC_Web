@@ -1,0 +1,23 @@
+RuneScape-ENA Regular
+
+Файл: assets/fonts/RuneScape-ENA.ttf
+Файл шрифта скопирован без изменений.
+
+Сведения из метаданных исходного TTF:
+Copyright: Copyright nayfan 2010
+Designer: petusudo.
+License: Creative Commons Attribution No Derivatives
+Значение OS/2 fsType: 4 (Preview & Print embedding).
+Точная версия Creative Commons в метаданных этого файла не указана.
+
+Атрибуция: RuneScape-ENA: nayfan / petusudo. CC BY-ND.
+
+Источник оригинального архива:
+https://disk.yandex.ru/d/zIcDNaEVlJNmMg
+Страница, с которой получена ссылка на архив:
+https://smm-design.ru/shrifty-iz-igr-kirillica/
+Карточка шрифта:
+https://online-fonts.com/fonts/runescape-ena
+
+Этот документ фиксирует сведения исходного файла и его происхождение.
+Он не заменяет текст лицензии и не объявляет дополнительных прав.

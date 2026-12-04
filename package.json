@@ -1,0 +1,12 @@
+{
+  "name": "last-chance-kavun4ekz-dev",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Last Chance — сайт kavun4ekz dev",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check assets/app.js && node --check assets/nav.js",
+    "preview": "python3 -m http.server 4173 --directory dist",
+    "package": "python3 scripts/package.py"
+  }
+}

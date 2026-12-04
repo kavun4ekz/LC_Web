@@ -1,0 +1,208 @@
+[
+  {
+    "file": "assets/images/lost-media.webp",
+    "source_type": "user_attachment",
+    "original_filename": "LostMedia.webp",
+    "width": 1328,
+    "height": 1328,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      0,
+      1328,
+      1328
+    ],
+    "size_bytes": 150350,
+    "sha256": "d4aac56e91ff81d1361dc70c55621bebeb5a5693725c44964cb94931305b6a68"
+  },
+  {
+    "file": "assets/images/last-chance-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "GameLogoSteam.webp",
+    "width": 1280,
+    "height": 250,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      34,
+      1260,
+      228
+    ],
+    "size_bytes": 3652,
+    "sha256": "5e0b60a293f7f4bf219365dad3619a13f6955d193162c2539d102dd6fbcd2343"
+  },
+  {
+    "file": "assets/images/studio-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "kv4 logo.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      299,
+      154,
+      726,
+      874
+    ],
+    "size_bytes": 7902,
+    "sha256": "3976b5f22ee7695e814f4970c149049a7fc84a0557cacd89b84333f5e4ac9714"
+  },
+  {
+    "file": "assets/images/txc-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "ToxicDeveloperLogo_LastChanceStyle.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      36,
+      36,
+      989,
+      995
+    ],
+    "size_bytes": 32692,
+    "sha256": "09044b0e5ee0d029caba36fdbefdbefb1cfc2cb96f3215be62333135e7e6b22d"
+  },
+  {
+    "file": "assets/images/backwar-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "t_backwar.webp",
+    "width": 1024,
+    "height": 1024,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      49,
+      360,
+      995,
+      664
+    ],
+    "size_bytes": 25962,
+    "sha256": "f1baddd842685f96e6148826f7ea2425e01401da82da25ed31f7cd5fe7d198cc"
+  },
+  {
+    "file": "assets/images/unreal-engine-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "UE-Secondary-Logo-2023-Horizontal-White.webp",
+    "width": 2048,
+    "height": 283,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      0,
+      2048,
+      283
+    ],
+    "size_bytes": 11734,
+    "sha256": "1947ff629e07cfe0b3a10179ee624fd3a04ab6abf17b0822b452ea12c2ecb717"
+  },
+  {
+    "file": "assets/images/wwise-logo.webp",
+    "source_type": "user_attachment",
+    "original_filename": "AK_POWERED BY LOGO_WHITE.webp",
+    "width": 1448,
+    "height": 1309,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      0,
+      0,
+      1448,
+      1309
+    ],
+    "size_bytes": 31760,
+    "sha256": "8a7de755dc6be31ea2661ba072983817ccbf2c5c5013ef1a9837ad2d3e7be06f"
+  },
+  {
+    "file": "assets/images/editions.webp",
+    "source_type": "user_attachment",
+    "original_filename": "EDITIONS_saved.webp",
+    "width": 2048,
+    "height": 2048,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      41,
+      40,
+      1989,
+      1991
+    ],
+    "size_bytes": 48328,
+    "sha256": "31ea84dc4d28df68de9075b065d4298b5eefd6e22646b48435f712c759ca07db"
+  },
+  {
+    "file": "assets/images/devlog-september.webp",
+    "source_type": "user_attachment",
+    "original_filename": "steam_060926.webp",
+    "width": 1440,
+    "height": 810,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 50194,
+    "sha256": "d4654e5949bbcb537dd15d896757d4eff3c90d128a2743f60dc7db1a5d2e47f5"
+  },
+  {
+    "file": "assets/images/screenshot_06.jpg",
+    "source_type": "steam_screenshot",
+    "source_url": "https://store.steampowered.com/app/4383640/Last_Chance/",
+    "download_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383640/651aff133b922713783e85a566e938020f7d5fdd/ss_651aff133b922713783e85a566e938020f7d5fdd.1920x1080.jpg?t=1792009520",
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 183610,
+    "sha256": "e95ab6149fe4ccccabc2000cf8071b6878f3ed7c0b89630550b07775b45f4781"
+  },
+  {
+    "file": "assets/images/screenshot_00.jpg",
+    "source_type": "steam_screenshot",
+    "source_url": "https://store.steampowered.com/app/4383640/Last_Chance/",
+    "download_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383640/a490ce6bf6448831c520a9b5be048f3ce920534c/ss_a490ce6bf6448831c520a9b5be048f3ce920534c.1920x1080.jpg?t=1792009520",
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 186701,
+    "sha256": "f3ba72613710e59f4f65da46897bf296987eaf979e2649fd9cc6ae1f9d6e540e"
+  },
+  {
+    "file": "assets/images/screenshot_05.jpg",
+    "source_type": "steam_screenshot",
+    "source_url": "https://store.steampowered.com/app/4383640/Last_Chance/",
+    "download_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383640/4a5a17808ad537df85f9ca8986bc4bde155504cc/ss_4a5a17808ad537df85f9ca8986bc4bde155504cc.1920x1080.jpg?t=1792009520",
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 303551,
+    "sha256": "0cea96da44619ed17022fcd50480fa9e8acbca91871d9b04f280526d065263a8"
+  },
+  {
+    "file": "assets/images/screenshot_08.jpg",
+    "source_type": "steam_screenshot",
+    "source_url": "https://store.steampowered.com/app/4383640/Last_Chance/",
+    "download_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383640/12ad52836bf29ac282805d529a2f7fb3d3e4d215/ss_12ad52836bf29ac282805d529a2f7fb3d3e4d215.1920x1080.jpg?t=1792009520",
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 395781,
+    "sha256": "e0c5941bcadd17f72ca4b86e850693324940df9736ed53581c14f516d0d3b6db"
+  },
+  {
+    "file": "assets/images/screenshot_01.jpg",
+    "source_type": "steam_screenshot",
+    "source_url": "https://store.steampowered.com/app/4383640/Last_Chance/",
+    "download_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4383640/0b67b02da121181143abec845238474b67a827ce/ss_0b67b02da121181143abec845238474b67a827ce.1920x1080.jpg?t=1792009520",
+    "width": 1920,
+    "height": 1080,
+    "mode": "RGB",
+    "alpha_bbox": null,
+    "size_bytes": 174800,
+    "sha256": "4509e2cf4e2cf533cc23a402c9a91f721634f7cd706ad8b383bfa384c686e0af"
+  },
+  {
+    "file": "assets/fonts/RuneScape-ENA.ttf",
+    "family": "RuneScape-ENA",
+    "source_url": "https://disk.yandex.ru/d/zIcDNaEVlJNmMg",
+    "size_bytes": 46316,
+    "sha256": "c018123591e80c3161168f5829963e75bbbe0d722b81cbffda8e7d01c7c5f5e7"
+  }
+]
