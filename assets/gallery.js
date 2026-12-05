@@ -50,6 +50,21 @@
     return thumbnail ? shot.thumbnail : shot.full;
   }
 
+  function cornerMask(key) {
+    let state = 2166136261;
+    for (const char of key) state = Math.imul(state ^ char.charCodeAt(0), 16777619) >>> 0;
+    const inset = (min, max) => {
+      state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+      return min + state / 4294967296 * (max - min);
+    };
+    const x = () => inset(.6, 2.2);
+    const y = () => inset(1, 3.5);
+    // Reveal the black background at four independently inset corners.
+    // This clips the edges only; the screenshot itself is never skewed.
+    const points = [[x(), y()], [100 - x(), y()], [100 - x(), 100 - y()], [x(), 100 - y()]];
+    return `polygon(${points.map(([left, top]) => `${left.toFixed(2)}% ${top.toFixed(2)}%`).join(',')})`;
+  }
+
   function prepareImage(src, priority = 'auto') {
     const url = new URL(src, location.href).href;
     const existing = imageCache.get(url);
@@ -132,6 +147,7 @@
     const commit = image => {
       if (request !== viewRequest) return;
       image.alt = text(localByKey.get(shot.key)?.altKey || 'shot.generic.alt', position + 1);
+      image.style.setProperty('--screenshot-clip', cornerMask(shot.key));
       if (display !== image) {
         display.replaceWith(image);
         display = image;
