@@ -4,7 +4,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / 'release' / 'Last_Chance_Site.zip'
-INCLUDE = ['index.html', 'README.md', 'package.json', 'assets', 'licenses', 'scripts']
+INCLUDE = ['index.html', 'README.md', 'package.json', 'assets', 'licenses', 'scripts', 'worker']
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 files = []
 for name in INCLUDE:

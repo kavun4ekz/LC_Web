@@ -35,39 +35,6 @@
   const ro = new ResizeObserver(() => { cancelAnimationFrame(resizeFrame); resizeFrame = requestAnimationFrame(redrawButtons); });
   buttons.forEach(button => ro.observe(button));
 
-  const triggers = [...document.querySelectorAll('[data-lightbox]')];
-  const dialog = document.querySelector('.lightbox');
-  const display = dialog.querySelector('.lightbox-image');
-  const caption = dialog.querySelector('#lightbox-caption');
-  const count = dialog.querySelector('.lightbox-count');
-  let current = 0, returnFocus = null;
-  function show(index) {
-    current = (index + triggers.length) % triggers.length;
-    const trigger = triggers[current];
-    display.src = trigger.dataset.lightbox;
-    display.alt = trigger.querySelector('img')?.alt || trigger.dataset.caption;
-    caption.textContent = trigger.dataset.caption;
-    count.textContent = `${current + 1} / ${triggers.length}`;
-  }
-  triggers.forEach((trigger, index) => trigger.addEventListener('click', () => {
-    returnFocus = trigger;
-    show(index);
-    dialog.showModal();
-    document.documentElement.classList.add('modal-open');
-    requestAnimationFrame(redrawButtons);
-    dialog.querySelector('[data-close-lightbox]').focus({ preventScroll: true });
-  }));
-  dialog.querySelector('[data-close-lightbox]').addEventListener('click', () => dialog.close());
-  dialog.querySelector('[data-prev-shot]').addEventListener('click', () => show(current - 1));
-  dialog.querySelector('[data-next-shot]').addEventListener('click', () => show(current + 1));
-  dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
-  dialog.addEventListener('keydown', event => {
-    if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
-    if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
-  });
-  dialog.addEventListener('close', () => { document.documentElement.classList.remove('modal-open'); returnFocus?.focus({ preventScroll: true }); });
-  document.addEventListener('site:languagechange', () => {
-    redrawButtons();
-    if (dialog.open) show(current);
-  });
+  document.addEventListener('site:galleryopen', () => requestAnimationFrame(redrawButtons));
+  document.addEventListener('site:languagechange', redrawButtons);
 })();

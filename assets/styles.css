@@ -578,10 +578,8 @@ h3 {
   gap:28px
 }
 .lightbox-top {
-  margin-bottom:26px
-}
-.lightbox-top>p {
-  font-size:2.25rem
+  margin-bottom:26px;
+  justify-content:flex-end
 }
 .lightbox-image {
   width:100%;
