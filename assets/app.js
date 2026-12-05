@@ -20,7 +20,7 @@
   function outline(button, index) {
     const { width, height } = button.getBoundingClientRect();
     if (!width || !height) return;
-    let state = hash(`${button.textContent.trim()}-${index}`);
+    let state = hash(`button-${button.dataset.shapeSeed || index}`);
     const random = () => { state = (Math.imul(state, 1664525) + 1013904223) >>> 0; return state / 4294967296; };
     const dx = Math.min(8, height * .13), dy = Math.min(7, height * .11);
     const jitter = limit => (random() < .5 ? -1 : 1) * (2 + random() * Math.max(0, limit - 2));
@@ -66,4 +66,8 @@
     if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
   });
   dialog.addEventListener('close', () => { document.documentElement.classList.remove('modal-open'); returnFocus?.focus({ preventScroll: true }); });
+  document.addEventListener('site:languagechange', () => {
+    redrawButtons();
+    if (dialog.open) show(current);
+  });
 })();

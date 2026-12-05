@@ -119,6 +119,8 @@
   });
   const resize = new ResizeObserver(() => { render(); syncToScroll(); });
   resize.observe(nav);
+  items.forEach(item => resize.observe(item));
+  document.addEventListener('site:languagechange', () => { render(); syncToScroll(); });
   document.fonts?.ready.then(() => { render(); syncToScroll(); });
 
   select(selected);

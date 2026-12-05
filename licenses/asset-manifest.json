@@ -204,5 +204,31 @@
     "source_url": "https://disk.yandex.ru/d/zIcDNaEVlJNmMg",
     "size_bytes": 46316,
     "sha256": "c018123591e80c3161168f5829963e75bbbe0d722b81cbffda8e7d01c7c5f5e7"
+  },
+  {
+    "file": "assets/images/arrow-idle.webp",
+    "source_type": "user_attachment",
+    "original_filename": "arrow_idle.webp",
+    "width": 512,
+    "height": 512,
+    "mode": "RGBA",
+    "alpha_bbox": [
+      83,
+      149,
+      430,
+      363
+    ],
+    "size_bytes": 4278,
+    "sha256": "bac92cf9f17267cb5291ad1b2867490aae4b31fa48b4e0de6d5425a9aad47465"
+  },
+  {
+    "file": "assets/fonts/LastChancePixelFallback.ttf",
+    "family": "LastChancePixelFallback",
+    "source_type": "renamed_OFL_derivative",
+    "source_family": "Pixelify Sans",
+    "license_file": "licenses/PIXEL-FALLBACK.txt",
+    "modification": "Renamed font; U+0406 aliases original Latin I outline. Original RuneScape is unchanged.",
+    "size_bytes": 79560,
+    "sha256": "25fcf053a8cd618ef4445d2dedb5a79131528ebb384dd50d85a1940ef8a73852"
   }
 ]

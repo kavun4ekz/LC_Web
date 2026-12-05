@@ -1,0 +1,263 @@
+/* Phone content only. Header, navigation and language-control geometry stay intact. */
+@media (max-width:600px) {
+  main,.site-footer,.lightbox {
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+
+  main .hero-content {
+    padding-block:22px 22px;
+  }
+  main .hero-present {
+    font-size:1rem;
+    line-height:1.15;
+  }
+  main .hero h1 {
+    width:100%;
+    max-width:400px;
+    margin-top:18px;
+    margin-bottom:18px;
+  }
+  main .hero-headline {
+    font-size:clamp(1.75rem,7.6vw,2.1rem);
+    line-height:1.12;
+    margin-bottom:12px;
+  }
+  main .hero-description {
+    font-size:1.375rem;
+    line-height:1.3;
+    max-width:100%;
+  }
+  main .release-status {
+    margin-top:18px;
+    padding-left:14px;
+    font-size:1rem;
+    line-height:1.2;
+  }
+  main .release-status::before {
+    width:5px;
+    height:5px;
+    top:.45em;
+  }
+  main .hero-actions {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    align-items:stretch;
+    gap:14px;
+    margin-top:22px;
+    width:100%;
+  }
+  main .hero-actions .cut-button:first-child,
+  main .hero-actions .cut-button:last-child {
+    width:100%;
+    max-width:none;
+    min-width:0;
+    min-height:52px;
+    padding:10px 11px;
+    font-size:clamp(1.125rem,4.8vw,1.25rem);
+    line-height:1.18;
+    letter-spacing:.03em;
+    white-space:normal;
+    text-wrap:balance;
+  }
+  main .hero-art {
+    height:clamp(210px,60vw,270px);
+  }
+  main .hero-art img {
+    object-position:65% 65%;
+  }
+  main .hero-bottom {
+    min-height:28px;
+  }
+
+  main .section {
+    padding-top:32px;
+    padding-bottom:36px;
+    scroll-margin-top:16px;
+  }
+  main .section-meta,
+  main .editions .section-meta {
+    gap:16px;
+    margin-bottom:22px;
+  }
+  main .section-meta .eyebrow {
+    font-size:.9375rem;
+    line-height:1.2;
+    min-width:0;
+  }
+  main h2,
+  main .about-copy h2 {
+    font-size:clamp(2.125rem,9vw,2.5rem);
+    line-height:1.08;
+  }
+  main .about-copy h2 {
+    margin-bottom:20px;
+  }
+  main .about-copy>p:not(.eyebrow) {
+    font-size:1.375rem;
+    line-height:1.3;
+  }
+  main .about-tags {
+    margin-top:22px;
+    padding-top:17px;
+    font-size:1rem;
+    line-height:1.25;
+  }
+  main .about-grid { gap:24px; }
+  main .feature-shot { border-width:2px; }
+
+  main .media {
+    margin-top:32px;
+    scroll-margin-top:16px;
+  }
+  main .section-heading {
+    gap:18px;
+  }
+  main .media .section-heading {
+    margin-bottom:24px;
+  }
+  main .media h3 {
+    font-size:2rem;
+    line-height:1.1;
+  }
+  main .section-heading .cut-button {
+    min-height:44px;
+    padding:8px 16px;
+    font-size:1.25rem;
+    letter-spacing:.06em;
+    white-space:normal;
+  }
+  main .gallery {
+    gap:22px;
+  }
+  main .gallery figcaption {
+    margin-top:8px;
+    font-size:1.375rem;
+    line-height:1.2;
+  }
+  main .shot-hint {
+    font-size:1.125rem;
+    bottom:10px;
+    left:10px;
+  }
+
+  main .section-intro {
+    margin-top:14px;
+    font-size:1.375rem;
+    line-height:1.25;
+  }
+  main .editions-grid {
+    margin-top:24px;
+    gap:24px;
+  }
+  main .editions-art {
+    width:min(100%,330px);
+    justify-self:center;
+  }
+  main .edition h3 {
+    font-size:2rem;
+    line-height:1.1;
+    margin-bottom:14px;
+  }
+  main .edition p,main .edition ul {
+    font-size:1.375rem;
+    line-height:1.3;
+  }
+  main .edition-default { padding-bottom:24px; }
+  main .edition-rich { padding-top:24px; }
+  main .edition li+li { margin-top:7px; }
+  main .edition-action { margin-top:24px; }
+  main .edition-action>p {
+    margin-bottom:18px;
+    font-size:1.25rem;
+    line-height:1.25;
+  }
+  main .edition-action .cut-button {
+    width:100%;
+    min-width:0;
+    min-height:50px;
+    padding:10px 16px;
+    font-size:1.375rem;
+    letter-spacing:.035em;
+    white-space:normal;
+  }
+
+  main .news>.eyebrow {
+    margin-bottom:20px;
+    font-size:1rem;
+    line-height:1.2;
+  }
+  main .news .section-heading { margin-bottom:26px; }
+  main .news-grid { gap:24px; }
+  main .news-sticker {
+    max-width:60%;
+    padding:8px 12px 9px 23px;
+    font-size:.9375rem;
+    line-height:1.1;
+  }
+  main .news-copy .eyebrow {
+    margin-bottom:14px;
+    font-size:1rem;
+    line-height:1.2;
+  }
+  main .news-copy h3 {
+    font-size:clamp(2rem,8.5vw,2.375rem);
+    line-height:1.1;
+    margin-bottom:16px;
+  }
+  main .news-copy>p:not(.eyebrow) {
+    font-size:1.375rem;
+    line-height:1.3;
+  }
+  main .news-copy .cut-button {
+    margin-top:24px;
+    min-height:48px;
+    padding:10px 18px;
+    font-size:1.375rem;
+    letter-spacing:.05em;
+    white-space:normal;
+  }
+
+  .site-footer { padding-top:10px; }
+
+  .lightbox {
+    width:calc(100vw - 24px);
+    max-width:calc(100vw - 24px);
+    padding:16px;
+  }
+  .lightbox-top {
+    gap:16px;
+    margin-bottom:20px;
+  }
+  .lightbox-top>p {
+    min-width:0;
+    font-size:1.375rem;
+    line-height:1.15;
+  }
+  .lightbox .cut-button {
+    min-height:44px;
+    padding:8px 10px;
+    font-size:1.125rem;
+    line-height:1.15;
+    letter-spacing:.02em;
+    white-space:normal;
+  }
+  .lightbox-top .cut-button { flex-shrink:0; }
+  .lightbox-bottom {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+    align-items:center;
+    gap:10px;
+    margin-top:20px;
+  }
+  .lightbox-bottom .cut-button { width:100%; }
+  .lightbox-count { font-size:1.125rem; }
+}
+
+@media (max-width:350px) {
+  .lightbox .cut-button {
+    font-size:1rem;
+    padding-inline:8px;
+    letter-spacing:0;
+  }
+}

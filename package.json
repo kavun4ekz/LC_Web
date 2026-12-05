@@ -5,7 +5,7 @@
   "description": "Last Chance — сайт kavun4ekz dev",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "check": "node --check assets/app.js && node --check assets/nav.js",
+    "check": "node --check assets/app.js && node --check assets/nav.js && node --check assets/translations.js && node --check assets/language.js",
     "preview": "python3 -m http.server 4173 --directory dist",
     "package": "python3 scripts/package.py"
   }
